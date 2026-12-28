@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Accepted,Accepted,PASS,All validation checks passed
-T02,Missing or empty input,Rejected,Rejected,PASS,Dataset is empty
-T03,Constraint violation,Rejected,Rejected,PASS,Negative demand values
+T01,Normal input,Accepted,Accepted,PASS,Normal dataset: all validation checks passed
+T02,Missing or empty input,Rejected,Rejected,PASS,Empty input correctly rejected
+T03,Constraint violation,Rejected,Rejected,PASS,Negative demand constraint correctly rejected
