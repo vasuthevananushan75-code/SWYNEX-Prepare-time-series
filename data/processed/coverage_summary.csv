@@ -1,0 +1,4 @@
+sku,total_dates,observed_records,missing_records
+SKU-01,54,54,0
+SKU-02,54,53,1
+SKU-03,54,53,1
